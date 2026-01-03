@@ -1,0 +1,260 @@
+{
+  "module": [],
+  "import_statement": [],
+  "import_prefix": [],
+  "relative_import": [],
+  "future_import_statement": [],
+  "import_from_statement": [
+    "module_name"
+  ],
+  "aliased_import": [
+    "alias",
+    "name"
+  ],
+  "wildcard_import": [],
+  "print_statement": [
+    "argument"
+  ],
+  "chevron": [],
+  "assert_statement": [],
+  "expression_statement": [],
+  "tuple_expression": [],
+  "named_expression": [
+    "name",
+    "value"
+  ],
+  "return_statement": [],
+  "delete_statement": [],
+  "raise_statement": [
+    "cause"
+  ],
+  "pass_statement": [],
+  "break_statement": [],
+  "continue_statement": [],
+  "if_statement": [
+    "alternative",
+    "condition",
+    "consequence"
+  ],
+  "elif_clause": [
+    "condition",
+    "consequence"
+  ],
+  "else_clause": [
+    "body"
+  ],
+  "match_statement": [
+    "body",
+    "subject"
+  ],
+  "case_clause": [
+    "consequence",
+    "guard"
+  ],
+  "for_statement": [
+    "alternative",
+    "body",
+    "left",
+    "right"
+  ],
+  "while_statement": [
+    "alternative",
+    "body",
+    "condition"
+  ],
+  "try_statement": [
+    "body"
+  ],
+  "except_clause": [
+    "alias",
+    "value"
+  ],
+  "finally_clause": [],
+  "with_statement": [
+    "body"
+  ],
+  "with_clause": [],
+  "with_item": [
+    "value"
+  ],
+  "function_definition": [
+    "body",
+    "name",
+    "parameters",
+    "return_type",
+    "type_parameters"
+  ],
+  "parameters": [],
+  "lambda_parameters": [],
+  "list_splat": [],
+  "dictionary_splat": [],
+  "global_statement": [],
+  "nonlocal_statement": [],
+  "exec_statement": [
+    "code"
+  ],
+  "type_alias_statement": [
+    "left",
+    "right"
+  ],
+  "class_definition": [
+    "body",
+    "name",
+    "superclasses",
+    "type_parameters"
+  ],
+  "type_parameter": [],
+  "parenthesized_list_splat": [],
+  "argument_list": [],
+  "decorated_definition": [
+    "definition"
+  ],
+  "decorator": [],
+  "block": [],
+  "expression_list": [],
+  "dotted_name": [],
+  "case_pattern": [],
+  "union_pattern": [],
+  "dict_pattern": [],
+  "keyword_pattern": [],
+  "splat_pattern": [],
+  "class_pattern": [],
+  "complex_pattern": [],
+  "parameter": [],
+  "pattern": [],
+  "tuple_pattern": [],
+  "list_pattern": [],
+  "default_parameter": [
+    "name",
+    "value"
+  ],
+  "typed_default_parameter": [
+    "name",
+    "type",
+    "value"
+  ],
+  "list_splat_pattern": [],
+  "dictionary_splat_pattern": [],
+  "as_pattern": [
+    "alias"
+  ],
+  "expression": [],
+  "primary_expression": [],
+  "not_operator": [
+    "argument"
+  ],
+  "boolean_operator": [
+    "left",
+    "operator",
+    "right"
+  ],
+  "binary_operator": [
+    "left",
+    "operator",
+    "right"
+  ],
+  "unary_operator": [
+    "argument",
+    "operator"
+  ],
+  "comparison_operator": [
+    "operators"
+  ],
+  "lambda": [
+    "body",
+    "parameters"
+  ],
+  "lambda_within_for_in_clause": [
+    "body",
+    "parameters"
+  ],
+  "assignment": [
+    "left",
+    "right",
+    "type"
+  ],
+  "augmented_assignment": [
+    "left",
+    "operator",
+    "right"
+  ],
+  "pattern_list": [],
+  "yield": [],
+  "attribute": [
+    "attribute",
+    "object"
+  ],
+  "subscript": [
+    "subscript",
+    "value"
+  ],
+  "slice": [],
+  "ellipsis": [],
+  "call": [
+    "arguments",
+    "function"
+  ],
+  "typed_parameter": [
+    "type"
+  ],
+  "type": [],
+  "splat_type": [],
+  "generic_type": [],
+  "union_type": [],
+  "constrained_type": [],
+  "member_type": [],
+  "keyword_argument": [
+    "name",
+    "value"
+  ],
+  "list": [],
+  "set": [],
+  "tuple": [],
+  "dictionary": [],
+  "pair": [
+    "key",
+    "value"
+  ],
+  "list_comprehension": [
+    "body"
+  ],
+  "dictionary_comprehension": [
+    "body"
+  ],
+  "set_comprehension": [
+    "body"
+  ],
+  "generator_expression": [
+    "body"
+  ],
+  "parenthesized_expression": [],
+  "for_in_clause": [
+    "left",
+    "right"
+  ],
+  "if_clause": [],
+  "conditional_expression": [],
+  "concatenated_string": [],
+  "string": [],
+  "string_content": [],
+  "interpolation": [
+    "expression",
+    "format_specifier",
+    "type_conversion"
+  ],
+  "escape_sequence": [],
+  "format_specifier": [],
+  "type_conversion": [],
+  "integer": [],
+  "float": [],
+  "identifier": [],
+  "keyword_identifier": [],
+  "true": [],
+  "false": [],
+  "none": [],
+  "await": [],
+  "comment": [],
+  "line_continuation": [],
+  "positional_separator": [],
+  "keyword_separator": []
+}

@@ -1,0 +1,630 @@
+{
+  "module": {
+    "query": "(module) @module",
+    "fields": []
+  },
+  "import_statement": {
+    "query": "(import_statement) @import_statement",
+    "fields": []
+  },
+  "import_prefix": {
+    "query": "(import_prefix) @import_prefix",
+    "fields": []
+  },
+  "relative_import": {
+    "query": "(relative_import) @relative_import",
+    "fields": []
+  },
+  "future_import_statement": {
+    "query": "(future_import_statement) @future_import_statement",
+    "fields": []
+  },
+  "import_from_statement": {
+    "query": "(import_from_statement\n  module_name: (_)? @module_name\n) @import_from_statement",
+    "fields": [
+      "module_name"
+    ]
+  },
+  "aliased_import": {
+    "query": "(aliased_import\n  alias: (_)? @alias\n  name: (_)? @name\n) @aliased_import",
+    "fields": [
+      "alias",
+      "name"
+    ]
+  },
+  "wildcard_import": {
+    "query": "(wildcard_import) @wildcard_import",
+    "fields": []
+  },
+  "print_statement": {
+    "query": "(print_statement\n  argument: (_)? @argument\n) @print_statement",
+    "fields": [
+      "argument"
+    ]
+  },
+  "chevron": {
+    "query": "(chevron) @chevron",
+    "fields": []
+  },
+  "assert_statement": {
+    "query": "(assert_statement) @assert_statement",
+    "fields": []
+  },
+  "expression_statement": {
+    "query": "(expression_statement) @expression_statement",
+    "fields": []
+  },
+  "tuple_expression": {
+    "query": "(tuple) @tuple_expression",
+    "fields": []
+  },
+  "named_expression": {
+    "query": "(named_expression\n  name: (_)? @name\n  value: (_)? @value\n) @named_expression",
+    "fields": [
+      "name",
+      "value"
+    ]
+  },
+  "return_statement": {
+    "query": "(return_statement) @return_statement",
+    "fields": []
+  },
+  "delete_statement": {
+    "query": "(delete_statement) @delete_statement",
+    "fields": []
+  },
+  "raise_statement": {
+    "query": "(raise_statement\n  cause: (_)? @cause\n) @raise_statement",
+    "fields": [
+      "cause"
+    ]
+  },
+  "pass_statement": {
+    "query": "(pass_statement) @pass_statement",
+    "fields": []
+  },
+  "break_statement": {
+    "query": "(break_statement) @break_statement",
+    "fields": []
+  },
+  "continue_statement": {
+    "query": "(continue_statement) @continue_statement",
+    "fields": []
+  },
+  "if_statement": {
+    "query": "(if_statement\n  alternative: (_)? @alternative\n  condition: (_)? @condition\n  consequence: (_)? @consequence\n) @if_statement",
+    "fields": [
+      "alternative",
+      "condition",
+      "consequence"
+    ]
+  },
+  "elif_clause": {
+    "query": "(elif_clause\n  condition: (_)? @condition\n  consequence: (_)? @consequence\n) @elif_clause",
+    "fields": [
+      "condition",
+      "consequence"
+    ]
+  },
+  "else_clause": {
+    "query": "(else_clause\n  body: (_)? @body\n) @else_clause",
+    "fields": [
+      "body"
+    ]
+  },
+  "match_statement": {
+    "query": "(match_statement\n  body: (_)? @body\n  subject: (_)? @subject\n) @match_statement",
+    "fields": [
+      "body",
+      "subject"
+    ]
+  },
+  "case_clause": {
+    "query": "(case_clause\n  consequence: (_)? @consequence\n  guard: (_)? @guard\n) @case_clause",
+    "fields": [
+      "consequence",
+      "guard"
+    ]
+  },
+  "for_statement": {
+    "query": "(for_statement\n  alternative: (_)? @alternative\n  body: (_)? @body\n  left: (_)? @left\n  right: (_)? @right\n) @for_statement",
+    "fields": [
+      "alternative",
+      "body",
+      "left",
+      "right"
+    ]
+  },
+  "while_statement": {
+    "query": "(while_statement\n  alternative: (_)? @alternative\n  body: (_)? @body\n  condition: (_)? @condition\n) @while_statement",
+    "fields": [
+      "alternative",
+      "body",
+      "condition"
+    ]
+  },
+  "try_statement": {
+    "query": "(try_statement\n  body: (_)? @body\n) @try_statement",
+    "fields": [
+      "body"
+    ]
+  },
+"except_clause": {
+    "query": "(except_clause\n  value: (_ \n    alias: (_)? @alias\n  )? @exception_type\n) @except_clause",
+    "fields": [
+      "value",
+      "alias"
+    ]
+  },
+  "finally_clause": {
+    "query": "(finally_clause) @finally_clause",
+    "fields": []
+  },
+  "with_statement": {
+    "query": "(with_statement\n  body: (_)? @body\n) @with_statement",
+    "fields": [
+      "body"
+    ]
+  },
+  "with_clause": {
+    "query": "(with_clause) @with_clause",
+    "fields": []
+  },
+  "with_item": {
+    "query": "(with_item\n  value: (_)? @value\n) @with_item",
+    "fields": [
+      "value"
+    ]
+  },
+  "function_definition": {
+    "query": "(function_definition\n  body: (_)? @body\n  name: (_)? @name\n  parameters: (_)? @parameters\n  return_type: (_)? @return_type\n  type_parameters: (_)? @type_parameters\n) @function_definition",
+    "fields": [
+      "body",
+      "name",
+      "parameters",
+      "return_type",
+      "type_parameters"
+    ]
+  },
+  "parameters": {
+    "query": "(parameters) @parameters",
+    "fields": []
+  },
+  "lambda_parameters": {
+    "query": "(lambda_parameters) @lambda_parameters",
+    "fields": []
+  },
+  "list_splat": {
+    "query": "(list_splat) @list_splat",
+    "fields": []
+  },
+  "dictionary_splat": {
+    "query": "(dictionary_splat) @dictionary_splat",
+    "fields": []
+  },
+  "global_statement": {
+    "query": "(global_statement) @global_statement",
+    "fields": []
+  },
+  "nonlocal_statement": {
+    "query": "(nonlocal_statement) @nonlocal_statement",
+    "fields": []
+  },
+  "exec_statement": {
+    "query": "(exec_statement\n  code: (_)? @code\n) @exec_statement",
+    "fields": [
+      "code"
+    ]
+  },
+  "type_alias_statement": {
+    "query": "(type_alias_statement\n  left: (_)? @left\n  right: (_)? @right\n) @type_alias_statement",
+    "fields": [
+      "left",
+      "right"
+    ]
+  },
+  "class_definition": {
+    "query": "(class_definition\n  body: (_)? @body\n  name: (_)? @name\n  superclasses: (_)? @superclasses\n  type_parameters: (_)? @type_parameters\n) @class_definition",
+    "fields": [
+      "body",
+      "name",
+      "superclasses",
+      "type_parameters"
+    ]
+  },
+  "type_parameter": {
+    "query": "(type_parameter) @type_parameter",
+    "fields": []
+  },
+  "parenthesized_list_splat": {
+    "query": "(parenthesized_list_splat) @parenthesized_list_splat",
+    "fields": []
+  },
+  "argument_list": {
+    "query": "(argument_list) @argument_list",
+    "fields": []
+  },
+  "decorated_definition": {
+    "query": "(decorated_definition\n  definition: (_)? @definition\n) @decorated_definition",
+    "fields": [
+      "definition"
+    ]
+  },
+  "decorator": {
+    "query": "(decorator) @decorator",
+    "fields": []
+  },
+  "block": {
+    "query": "(block) @block",
+    "fields": []
+  },
+  "expression_list": {
+    "query": "(expression_list) @expression_list",
+    "fields": []
+  },
+  "dotted_name": {
+    "query": "(dotted_name) @dotted_name",
+    "fields": []
+  },
+  "case_pattern": {
+    "query": "(case_pattern) @case_pattern",
+    "fields": []
+  },
+  "union_pattern": {
+    "query": "(union_pattern) @union_pattern",
+    "fields": []
+  },
+  "dict_pattern": {
+    "query": "(dict_pattern) @dict_pattern",
+    "fields": []
+  },
+  "keyword_pattern": {
+    "query": "(keyword_pattern) @keyword_pattern",
+    "fields": []
+  },
+  "splat_pattern": {
+    "query": "(splat_pattern) @splat_pattern",
+    "fields": []
+  },
+  "class_pattern": {
+    "query": "(class_pattern) @class_pattern",
+    "fields": []
+  },
+  "complex_pattern": {
+    "query": "(complex_pattern) @complex_pattern",
+    "fields": []
+  },
+  "parameter": {
+    "query": "(parameter) @parameter",
+    "fields": []
+  },
+  "pattern": {
+    "query": "(pattern) @pattern",
+    "fields": []
+  },
+  "tuple_pattern": {
+    "query": "(tuple_pattern) @tuple_pattern",
+    "fields": []
+  },
+  "list_pattern": {
+    "query": "(list_pattern) @list_pattern",
+    "fields": []
+  },
+  "default_parameter": {
+    "query": "(default_parameter\n  name: (_)? @name\n  value: (_)? @value\n) @default_parameter",
+    "fields": [
+      "name",
+      "value"
+    ]
+  },
+  "typed_default_parameter": {
+    "query": "(typed_default_parameter\n  name: (_)? @name\n  type: (_)? @type\n  value: (_)? @value\n) @typed_default_parameter",
+    "fields": [
+      "name",
+      "type",
+      "value"
+    ]
+  },
+  "list_splat_pattern": {
+    "query": "(list_splat_pattern) @list_splat_pattern",
+    "fields": []
+  },
+  "dictionary_splat_pattern": {
+    "query": "(dictionary_splat_pattern) @dictionary_splat_pattern",
+    "fields": []
+  },
+  "as_pattern": {
+    "query": "(as_pattern\n  alias: (_)? @alias\n) @as_pattern",
+    "fields": [
+      "alias"
+    ]
+  },
+  "expression": {
+    "query": "(expression) @expression",
+    "fields": []
+  },
+  "primary_expression": {
+    "query": "(primary_expression) @primary_expression",
+    "fields": []
+  },
+  "not_operator": {
+    "query": "(not_operator\n  argument: (_)? @argument\n) @not_operator",
+    "fields": [
+      "argument"
+    ]
+  },
+  "boolean_operator": {
+    "query": "(boolean_operator\n  left: (_)? @left\n  operator: (_)? @operator\n  right: (_)? @right\n) @boolean_operator",
+    "fields": [
+      "left",
+      "operator",
+      "right"
+    ]
+  },
+  "binary_operator": {
+    "query": "(binary_operator\n  left: (_)? @left\n  operator: (_)? @operator\n  right: (_)? @right\n) @binary_operator",
+    "fields": [
+      "left",
+      "operator",
+      "right"
+    ]
+  },
+  "unary_operator": {
+    "query": "(unary_operator\n  argument: (_)? @argument\n  operator: (_)? @operator\n) @unary_operator",
+    "fields": [
+      "argument",
+      "operator"
+    ]
+  },
+"comparison_operator": {
+    "query": "(comparison_operator\n  (_) @left\n  (\n    (_) @operator\n    (_) @right\n  )+\n) @comparison_operator",
+    "fields": []
+  },
+  "lambda": {
+    "query": "(lambda\n  body: (_)? @body\n  parameters: (_)? @parameters\n) @lambda",
+    "fields": [
+      "body",
+      "parameters"
+    ]
+  },
+"lambda_within_for_in_clause": {
+    "query": "(for_in_clause right: (lambda) @lambda_within_for_in_clause)",
+    "fields": ["right"]
+  },
+  "assignment": {
+    "query": "(assignment\n  left: (_)? @left\n  right: (_)? @right\n  type: (_)? @type\n) @assignment",
+    "fields": [
+      "left",
+      "right",
+      "type"
+    ]
+  },
+  "augmented_assignment": {
+    "query": "(augmented_assignment\n  left: (_)? @left\n  operator: (_)? @operator\n  right: (_)? @right\n) @augmented_assignment",
+    "fields": [
+      "left",
+      "operator",
+      "right"
+    ]
+  },
+  "pattern_list": {
+    "query": "(pattern_list) @pattern_list",
+    "fields": []
+  },
+  "yield": {
+    "query": "(yield) @yield",
+    "fields": []
+  },
+  "attribute": {
+    "query": "(attribute\n  attribute: (_)? @attribute\n  object: (_)? @object\n) @attribute",
+    "fields": [
+      "attribute",
+      "object"
+    ]
+  },
+  "subscript": {
+    "query": "(subscript\n  subscript: (_)? @subscript\n  value: (_)? @value\n) @subscript",
+    "fields": [
+      "subscript",
+      "value"
+    ]
+  },
+  "slice": {
+    "query": "(slice) @slice",
+    "fields": []
+  },
+  "ellipsis": {
+    "query": "(ellipsis) @ellipsis",
+    "fields": []
+  },
+  "call": {
+    "query": "(call\n  arguments: (_)? @arguments\n  function: (_)? @function\n) @call",
+    "fields": [
+      "arguments",
+      "function"
+    ]
+  },
+  "typed_parameter": {
+    "query": "(typed_parameter\n  type: (_)? @type\n) @typed_parameter",
+    "fields": [
+      "type"
+    ]
+  },
+  "type": {
+    "query": "(type) @type",
+    "fields": []
+  },
+  "splat_type": {
+    "query": "(splat_type) @splat_type",
+    "fields": []
+  },
+  "generic_type": {
+    "query": "(generic_type) @generic_type",
+    "fields": []
+  },
+"union_type": {
+    "query": "[(union_type) (type (binary_operator) @union_type)]",
+    "fields": []
+  },
+  "constrained_type": {
+    "query": "(constrained_type) @constrained_type",
+    "fields": []
+  },
+  "member_type": {
+    "query": "(member_type) @member_type",
+    "fields": []
+  },
+  "keyword_argument": {
+    "query": "(keyword_argument\n  name: (_)? @name\n  value: (_)? @value\n) @keyword_argument",
+    "fields": [
+      "name",
+      "value"
+    ]
+  },
+  "list": {
+    "query": "(list) @list",
+    "fields": []
+  },
+  "set": {
+    "query": "(set) @set",
+    "fields": []
+  },
+  "tuple": {
+    "query": "(tuple) @tuple",
+    "fields": []
+  },
+  "dictionary": {
+    "query": "(dictionary) @dictionary",
+    "fields": []
+  },
+  "pair": {
+    "query": "(pair\n  key: (_)? @key\n  value: (_)? @value\n) @pair",
+    "fields": [
+      "key",
+      "value"
+    ]
+  },
+  "list_comprehension": {
+    "query": "(list_comprehension\n  body: (_)? @body\n) @list_comprehension",
+    "fields": [
+      "body"
+    ]
+  },
+  "dictionary_comprehension": {
+    "query": "(dictionary_comprehension\n  body: (_)? @body\n) @dictionary_comprehension",
+    "fields": [
+      "body"
+    ]
+  },
+  "set_comprehension": {
+    "query": "(set_comprehension\n  body: (_)? @body\n) @set_comprehension",
+    "fields": [
+      "body"
+    ]
+  },
+  "generator_expression": {
+    "query": "(generator_expression\n  body: (_)? @body\n) @generator_expression",
+    "fields": [
+      "body"
+    ]
+  },
+  "parenthesized_expression": {
+    "query": "(parenthesized_expression) @parenthesized_expression",
+    "fields": []
+  },
+  "for_in_clause": {
+    "query": "(for_in_clause\n  left: (_)? @left\n  right: (_)? @right\n) @for_in_clause",
+    "fields": [
+      "left",
+      "right"
+    ]
+  },
+  "if_clause": {
+    "query": "(if_clause) @if_clause",
+    "fields": []
+  },
+  "conditional_expression": {
+    "query": "(conditional_expression) @conditional_expression",
+    "fields": []
+  },
+  "concatenated_string": {
+    "query": "(concatenated_string) @concatenated_string",
+    "fields": []
+  },
+  "string": {
+    "query": "(string) @string",
+    "fields": []
+  },
+  "string_content": {
+    "query": "(string_content) @string_content",
+    "fields": []
+  },
+  "interpolation": {
+    "query": "(interpolation\n  expression: (_)? @expression\n  format_specifier: (_)? @format_specifier\n  type_conversion: (_)? @type_conversion\n) @interpolation",
+    "fields": [
+      "expression",
+      "format_specifier",
+      "type_conversion"
+    ]
+  },
+  "escape_sequence": {
+    "query": "(escape_sequence) @escape_sequence",
+    "fields": []
+  },
+  "format_specifier": {
+    "query": "(format_specifier) @format_specifier",
+    "fields": []
+  },
+  "type_conversion": {
+    "query": "(type_conversion) @type_conversion",
+    "fields": []
+  },
+  "integer": {
+    "query": "(integer) @integer",
+    "fields": []
+  },
+  "float": {
+    "query": "(float) @float",
+    "fields": []
+  },
+  "identifier": {
+    "query": "(identifier) @identifier",
+    "fields": []
+  },
+  "keyword_identifier": {
+    "query": "(attribute\n  attribute: (identifier) @keyword_identifier\n) @keyword_identifier",
+    "fields": ["attribute"]
+  },
+  "true": {
+    "query": "(true) @true",
+    "fields": []
+  },
+  "false": {
+    "query": "(false) @false",
+    "fields": []
+  },
+  "none": {
+    "query": "(none) @none",
+    "fields": []
+  },
+  "await": {
+    "query": "(await) @await",
+    "fields": []
+  },
+  "comment": {
+    "query": "(comment) @comment",
+    "fields": []
+  },
+  "line_continuation": {
+    "query": "(line_continuation) @line_continuation",
+    "fields": []
+  },
+  "positional_separator": {
+    "query": "(positional_separator) @positional_separator",
+    "fields": []
+  },
+  "keyword_separator": {
+    "query": "(keyword_separator) @keyword_separator",
+    "fields": []
+  }
+}
